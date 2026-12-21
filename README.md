@@ -1,5 +1,13 @@
 # مهارات عربية لقنوات المحتوى
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![Arabic](https://img.shields.io/badge/Language-Arabic%20%2B%20English-green.svg)](#english)
+[![Agent Skills](https://img.shields.io/badge/Format-SKILL.md-blue.svg)](#المهارات)
+
+> Arabic AI-agent skills for content channels — proven on real channels, not theory.
+
+بقلم [حسام عبدالرحيم أحمد](https://github.com/hussamabdulraheem70-design) — صانع قنوات محتوى عربي قصير بوكلاء ذكاء اصطناعي.
+
 مهارات عملية (SKILL.md) لإنتاج محتوى عربي قصير بوكيل ذكاء اصطناعي، مجرّبة في قنوات حقيقية: وثائقيات قصيرة، ريلات أخبار تقنية، كاروسيلات تعليمية، وإدارة نشر بموافقات.
 
 كل مهارة ملف `SKILL.md` واحد بصيغة Agent Skills المفتوحة: انسخه لمجلد مهارات وكيلك أو الصق محتواه في المحادثة.
