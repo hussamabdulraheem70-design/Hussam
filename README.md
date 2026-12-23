@@ -22,6 +22,7 @@
 | [pre-render-geometry-qc](skills/pre-render-geometry-qc/SKILL.md) | فحص هندسي بالأرقام قبل الرندر لأفلام مرسومة بالكود |
 | [approval-gated-publishing](skills/approval-gated-publishing/SKILL.md) | نشر متعدد القنوات بموافقة صريحة لكل منشور، بلا نشر صامت |
 | [daily-chat-learning](skills/daily-chat-learning/SKILL.md) | تعلّم يومي لكل محادثة/مشروع من مصادر رسمية، وحفظ ما يفيد فقط |
+| [style-steal](skills/style-steal/SKILL.md) | ادرس مرجعًا، فرّغه، استخرج طريقته بالأرقام، وابنِ عملًا أصليًا بنفس الأسلوب دون نسخ مادة أو صوت |
 
 ## مبادئ مشتركة
 
@@ -32,7 +33,7 @@
 
 ## English
 
-Arabic content-channel skills for AI agents (open SKILL.md format): 90-second true-story documentaries with the method included, result-then-recipe carousels, single-hero news reels, numeric pre-render geometry QC for code-drawn films, approval-gated multi-channel publishing, and daily per-project learning from primary sources. Copy any `SKILL.md` into your agent's skills folder or paste it into chat.
+Arabic content-channel skills for AI agents (open SKILL.md format): 90-second true-story documentaries with the method included, result-then-recipe carousels, single-hero news reels, numeric pre-render geometry QC for code-drawn films, approval-gated multi-channel publishing, daily per-project learning from primary sources, and style-steal: study a reference, extract its method with numbers, build an original work in the same style without copying material or voice. Copy any `SKILL.md` into your agent's skills folder or paste it into chat.
 
 ## الترخيص
 
